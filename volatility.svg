@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" font-family="Arial,sans-serif" fill="#193650"><rect width="960" height="385" rx="14" fill="#F2F6F8"/>
+<text x="32" y="42" font-size="26" fill="#193650">Were invested sessions quieter?</text>
+<text x="32" y="74" font-size="16" fill="#193650">Daily return standard deviation   /   August 2019 – August 2024</text>
+<text x="683" y="73" font-size="17" fill="#007F77">■  Invested</text>
+<text x="810" y="73" font-size="16" fill="#193650">■  Skipped</text>
+<text x="32" y="138" font-size="18" fill="#193650">SPY</text>
+<rect x="118" y="110" width="199.00" height="20" rx="3" fill="#007F77"/>
+<text x="327.9979883440948" y="126" font-size="16" fill="#007F77">1.22%</text>
+<rect x="118" y="136" width="225.43" height="20" rx="3" fill="#193650"/>
+<text x="354.4342951050769" y="152" font-size="16" fill="#193650">1.38%</text>
+<text x="32" y="221" font-size="18" fill="#193650">QQQ</text>
+<rect x="118" y="193" width="251.22" height="20" rx="3" fill="#007F77"/>
+<text x="380.2230334727548" y="209" font-size="16" fill="#007F77">1.54%</text>
+<rect x="118" y="219" width="267.56" height="20" rx="3" fill="#193650"/>
+<text x="396.5552329695999" y="235" font-size="16" fill="#193650">1.64%</text>
+<text x="32" y="304" font-size="18" fill="#193650">TSLA</text>
+<rect x="118" y="276" width="705.49" height="20" rx="3" fill="#007F77"/>
+<text x="834.4882028861223" y="292" font-size="16" fill="#007F77">4.33%</text>
+<rect x="118" y="302" width="654.44" height="20" rx="3" fill="#193650"/>
+<text x="783.441015330163" y="318" font-size="16" fill="#193650">4.01%</text>
+<text x="32" y="365" font-size="15" fill="#193650">Each test contains 1,253 close-to-close returns. The prior session determines exposure.</text>
+</svg>
